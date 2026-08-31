@@ -1,0 +1,17 @@
+[project]
+name = "transformers-inference-api"
+version = "0.1.0"
+description = "FastAPI inference service around Hugging Face Transformers: text generation and embeddings, with latency/throughput measurement"
+requires-python = ">=3.11,<3.14"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

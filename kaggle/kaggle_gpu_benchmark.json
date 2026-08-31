@@ -1,0 +1,25 @@
+{
+  "device": "cuda",
+  "gpu_name": "Tesla P100-PCIE-16GB",
+  "avg_tokens_per_second": 115.68203726363886,
+  "runs": [
+    {
+      "prompt_tokens": 6,
+      "completion_tokens": 50,
+      "total_time_s": 0.7515669389999857,
+      "tokens_per_second": 66.52767359156141
+    },
+    {
+      "prompt_tokens": 9,
+      "completion_tokens": 50,
+      "total_time_s": 0.3586483679999901,
+      "tokens_per_second": 139.4123170804485
+    },
+    {
+      "prompt_tokens": 8,
+      "completion_tokens": 50,
+      "total_time_s": 0.3543432390000021,
+      "tokens_per_second": 141.1061211189067
+    }
+  ]
+}

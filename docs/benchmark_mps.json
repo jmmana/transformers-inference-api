@@ -1,0 +1,28 @@
+{
+  "device": "mps",
+  "load_time_s": 1.3387462079990655,
+  "avg_tokens_per_second": 118.12308333138775,
+  "runs": [
+    {
+      "prompt": "The future of artificial intelligence is",
+      "prompt_tokens": 6,
+      "completion_tokens": 50,
+      "total_time_s": 0.7156359999789856,
+      "tokens_per_second": 69.86792168290616
+    },
+    {
+      "prompt": "In machine learning, the most important concept is",
+      "prompt_tokens": 9,
+      "completion_tokens": 50,
+      "total_time_s": 0.37392158299917355,
+      "tokens_per_second": 133.7178763497867
+    },
+    {
+      "prompt": "PyTorch and Transformers work together by",
+      "prompt_tokens": 8,
+      "completion_tokens": 50,
+      "total_time_s": 0.3316013750154525,
+      "tokens_per_second": 150.78345196147035
+    }
+  ]
+}
